@@ -13,7 +13,7 @@ _Validating a New Concept in Federated Learning for Satellite Swarms_
 
 ## What does Project i54 do?
 Project i54 is intended to do the following:
-* [insert dotpoints to outline foundational usage + deliverables]\
+* [insert dotpoints to outline foundational usage + deliverables]
 
-Please see [How it Works](How-it-Works) for an in-depth explanation of the i54 System
+Please see [How it Works](How-it-Works) for an in-depth explanation of the i54 System!
 
