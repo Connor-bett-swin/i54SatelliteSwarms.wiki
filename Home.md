@@ -15,7 +15,5 @@ _Validating a New Concept in Federated Learning for Satellite Swarms_
 Project i54 is intended to do the following:
 * [insert dotpoints to outline foundational usage + deliverables]\
 
-**System Architecture**\
-[explanation of architecture - how the system works and how its broken down (pls mention its meant to be modular for standalone use)]\
-[add system architecture diagram in here]
+Please see [How it Works](How-it-Works) for an in-depth explanation of the i54 System
 
