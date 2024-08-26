@@ -1,3 +1,7 @@
+<div align="center">
+<img src="https://www.swinburne.edu.au/content/dam/media/brand/logo-long-full.svg" alt="Alt text" width="500"/>
+</div>
+
 # Project i54 
 _Validating a New Concept in Federated Learning for Satellite Swarms_
 1. [What is Project i54?](#What-is-Project-i54?)
