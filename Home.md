@@ -21,10 +21,11 @@ Project i54 is designed to be a simulation suite that validates the developed al
 [probably a basic diagram for the client's concept + issue]
 
 ## What does Project i54 do?
-Project i54 is intended to do the following:
-* [insert dotpoints to outline foundational usage + deliverables]
-
-
+Project i54 is intended to do the following [insert dotpoints to outline foundational usage + deliverables]:
+* Work as a simulation suite wherein the user is able to configure parameters based on what they are testing
+* Simulation suite includes a satellite orbit simulator as the entry point, allowing insertion of TLE files utilised for defining orbital scenarios
+* A Federated Learning framework to support the FL simulation as it would occur within orbital edge computing
+* 
 
 
 Please see [How it Works](How-it-Works) for an in-depth explanation of the i54 System!
