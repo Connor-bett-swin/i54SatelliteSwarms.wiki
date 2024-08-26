@@ -10,8 +10,12 @@ Project i54 is a Python-based system which will be used as a validation tool for
 
 **Initial Concept**\
 \
-[add smth abt what the client's concept of FLOMPS is meant to cover]\
-The initial concept that Project i54 originates, stems from the growing demand of Earth Observational data and its 
+[add smth abt what the client's concept of FLOMPS is meant to cover]
+
+The initial concept that Project i54 originates, stems from the growing demand of Earth Observational data and its high threshold for time and power consumption during the transmission of cosmic-scale data. In this case, researchers are looking toward the application of Machine Learning in space wherein satellites have the ability to transmit trained models during the course of their orbits; a method tokened as distributed training which extends the concept of Federated Learning.
+
+Essentially, the algorithm that Project i54 is meant to validate 
+
 [probably a basic diagram for the client's concept + issue]
 
 ## What does Project i54 do?
