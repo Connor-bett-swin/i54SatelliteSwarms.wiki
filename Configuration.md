@@ -2,7 +2,7 @@
 > [insert list of config options]
 1. [Introduction](#Introduction)
 2. [Json Configuration](#Json-Configuration)
-   1. [sat_sim](#sat_sim)\
+   1. [sat_sim](sat_sim)\
       a. start_time\
       b. end_time\
       c. satellite_count\
