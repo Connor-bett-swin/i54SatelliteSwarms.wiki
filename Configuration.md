@@ -3,14 +3,13 @@
 1. [Introduction](#Introduction)
 2. [Json Configuration](#Json-Configuration)
    1. [sat_sim](#sat_sim)\
-      a. start_time\
+      a. [start_time](#start_time)\
       b. end_time\
       c. satellite_count\
       d. constellation_type\
       e. ground_station\
       f. lat\
       g. long\
-      h. start_time
    2. algorithm\
       a. no_of_nodes\
       b. node_names
