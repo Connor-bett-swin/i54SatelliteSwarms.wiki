@@ -7,3 +7,5 @@
 ## System Architecture
 [explanation of architecture - how the system works and how its broken down (pls mention its meant to be modular for standalone use)]\
 [add system architecture diagram in here]
+
+![](Sat FL Sim UML class.jpeg)
