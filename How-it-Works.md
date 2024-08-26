@@ -1,8 +1,10 @@
 ## Contents
 1. [System Architecture](#System-Architecture)
-2. [Deep-Dive into the System Design](#Deep-Dive-into-the-System-Design)
+2. [Deep-Dive into the System Design](#Deep-Dive-into-the-System-Design)\
+   i. [Control Block and Satellite Simulator Block](#Control-Block-and-Satellite-Simulator-Block) \
+   ii. [Algorithm Block](#Algorithm-Block)\
+   iii. [Federated Learning Block](#Federated-Learning-Block)
 3.
-4.
 
 ## System Architecture
 > [brief overview of the system architecture]
@@ -22,7 +24,7 @@
 <img src="https://github.com/Connor-bett-swin/i54SatelliteSwarms/blob/Wiki-Images/Sat%20FL%20Sim%20UML%20class%20-%20Copy%20(4).jpeg" alt="Alt text" width="700"/>
 </div>
 
-### Control Block & Satellite Simulator Block
+### Control Block and Satellite Simulator Block
 
 > What does it do?
 
