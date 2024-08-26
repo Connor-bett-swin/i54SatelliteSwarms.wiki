@@ -27,7 +27,7 @@
 ## Command Properties
 ### Json Configuration
 [list of config options with in-depth explanation of what they are + intend to do and where to locate]\
-####sat_sim
+#### sat_sim
 **start_time**\
 **end_time**\
 **satellite_count**\
