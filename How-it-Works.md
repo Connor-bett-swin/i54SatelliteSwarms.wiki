@@ -102,6 +102,7 @@ The Federated Learning Block is responsible for starting a number of clients to 
 **FL:**
 * num_clients: manual configuration of how many clients you want created for the FL execution, this will be overridden in the context of a FLOMPS execution as the client count will be decided by the number of satellites present in the ingested TLE file.
 * num_rounds: Manual configuration of the number of rounds for the FL execution to process before returning the results
+
 **ML:**
 * model_type: The machine learning model that will be utilised to train on the dataset (Current Model Inputs Supported: “ResNet50”, “SimpleCNN” )
 * data_set: the given dataset that will be distributed to the clients for training (Current Model Inputs Supported:  “MNIST” )
