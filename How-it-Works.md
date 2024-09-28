@@ -67,6 +67,13 @@ class ModuleKey(Enum):
     "end_time": "2024-09-24 12:00:00",
 ```
 
+## Argument Parser
+The <system name> Argument Parser is a hierarchy of commands and options for the CLI to configure modules, run a simulation workflow and update global system settings. 
+1. **Commands** - The first hierarchy level consists of commands of which there are two types: Workflow Commands and System Commands. All arguments pertaining to a particular workflow are embedded in its command. 
+2. **Subparsers** - The next level introduces subparsers for each workflow. These are generally per module, but a workflow can also have subparsers for unique configurations, such as standalone module execution. 
+    * To promote modularity, module subparsers are defined irrespective of workflow commands, such that they can be plugged into any. For example, the Satellite Simulator functionality may be applicable to both FLOMPS and another workflow. In this case, a singular defined Satellite Simulator subparser can be provided to both FLOMPS and other commands. 
+3. **Arguments** - Finally, within subparsers, arguments are specified which correspond with the JSON configuration file properties designed to be user-facing.
+
 ## Control Block and Satellite Simulator Block
 
 > What does it do?
