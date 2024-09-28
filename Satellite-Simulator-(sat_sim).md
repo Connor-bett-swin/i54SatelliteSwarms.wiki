@@ -16,7 +16,7 @@ This file manages configuration settings for SatSim by reading and applying them
 * read_options_from_file(): reads and loads options from a JSON file.
 
 **How it works:** Before sending the parameters to the main sat_sim.py logic, the configurations verifies the start and end times, timestep, and other settings.
-
+![](https://blogger.googleusercontent.com/img/a/AVvXsEiX0j-gAKG0Hb6QCHsV4BZRCXpD28zqEsVl0EW43jzolTcWD_7n6PR34k4D97pCULLn4LGDxkEwuh3RE9az7e8XzBSNVhVFwjVw0PEJlS72OnTW9tpM516WQs7Jsjg3qmK9JQH7jwM9axELGwcsQwSuQBCBgoxGzUiYokLj7572Ok237Q2EZg8zOfT0Ur4)
 ## sat_sim_handler.py
 This handler file uses the processed TLE data into the main logic of the simulation by handling it from files or direct inputs.
 
@@ -152,10 +152,12 @@ This core module coordinates the simulation process. Using TLE data, it calculat
 **CSV Output:**
 The CSV output will contain timestamps and the corresponding adjacency matrices. Each row represents the distance-based connection between satellites, with 1 indicating a connection and 0 indicating no connection.
  
+![](https://blogger.googleusercontent.com/img/a/AVvXsEgDY4jO2yqelOsHL6Wx1Dv8-9_B9zdRMZIWz_VtrGGEL8OcfQGba-GOBCBL_-fx6fQvpvoWJTfCM74WT-VyKR4roma1daVbdIES4foRhlVOBSaWFtXvYjS_63wcrtWwhkbCfSSJDRObWVjjoIBLdcqh-LtzItc1hj3Gut-y4jUJFBjV_t0BX-4_9eppIFE)
 
 **TXT Output:**
  In the text output format, each adjacency matrix is printed in a human-readable format, with timestamps before each matrix.
  
+![](https://blogger.googleusercontent.com/img/a/AVvXsEhvk9UOQIQbDW8mR1jbCImg7c2duiH-jKRyipr_Jx9kooWF1yuEa1ogmCmZN9e5sETpiEXUiP8OrpImWxybFOsS-ixa5Yq0GLz5c6d-Cwx1oxooVJiE28zNcOyDkmGYLXR9yq3rOZtmXuBtWkIEzF3A2BGfr0lCJo4Ew_KdDNx9LyPVlIB5nu417VEM9dM)
 ## Caveats and Constraints
 **TLE File Format:**
 * The TLE file must follow the standard NASA format, which consists of three lines per satellite:
@@ -164,16 +166,16 @@ The CSV output will contain timestamps and the corresponding adjacency matrices.
 * Line 1: The first line of orbital elements, containing satellite data such as epoch, inclination, and RAAN.
 
 * Line 2: The second line of orbital elements, containing elements like eccentricity, argument of perigee, mean anomaly, etc.
- 
+ ![](https://blogger.googleusercontent.com/img/a/AVvXsEgorTSnE0BXvtHLUYKN7_3PJu00J9AXT8m8RHZgvL619m5PXtkuf09-3wmNde4KaQK6wgwUI0FOKgCLeTtua70ENfXPMTsogyPAglDEoWQUb23kkT28Wm3Ur3AdsolkZQRQJpThL3y5pivtYjK9XXWB_ZPy0GVd6FwRlhaw7qrbDxRVo2ylJ_9njyjYaMI)
 Any deviation from this format (e.g., missing lines or incorrect field lengths) will result in parsing errors. Ensure that all satellites in the file have both orbital element lines.
 
 **Time Inputs:**
 Start and end times must be provided in UTC (YYYY-MM-DD HH:MM
 ) format. The timestep should be specified in minutes.
- 
+ ![](https://blogger.googleusercontent.com/img/a/AVvXsEiOyVOgupEC4XNm4cRiqNxA7gORn7zv-4nz4fbB-XjgDCpiSXLDfgOR30KNFuSAKrqoEqZO2kUD23nOGctt5FRucgMPKdmsrrJ_U0TaHjMwc4DPM2z9F5zLZ0sxAuD_MSyzU9nMsxk5obu6mVSMwUMc9GEO1tfoM1qzvcDCGnp0cBEroHztsK1IwpuhTTM)
 **Ground Station:**
 Optionally, users can specify a ground station location with latitude and longitude in decimal degrees.
- 
+ ![](https://blogger.googleusercontent.com/img/a/AVvXsEgSb9QWKCu1HtDNasrTDkso0pYa0vHGOXOnCEO0GrJ0rRmVRr_WNjHfZDhEA0WRcLaXAu2pegNnyhv2aquTfCRUMr6EWtmL5ykUoVQNPpUeTqk7Op6iqSfCO3ydznQNw6F0hQzNr4Gq5aG1mTID60kRlXO6dEoaZkoEE_A0rwQoHg41SEE10v33N_Wvq_0)
 ## Simulation Logic
 SatSim calculates satellite positions using Skyfield, which processes TLE data (orbital elements) and converts it into geocentric coordinates. The simulation progresses in discrete timesteps, where satellite positions are recalculated at each interval. Each timestep represents the time interval (in minutes) between successive satellite position calculations, allowing the system to model satellite movement dynamically over time.
  
@@ -231,7 +233,8 @@ To run a simulation using the CLI mode:
 5.	The system will output a CSV file with adjacency matrices for each 10-minute interval.
 
 An adjacency matrix will be generated for each of the ten minutes that a satellite position is calculated, assuming a timestep of ten minutes. With a 10-minute timestep, a simulation that starts at 00:00 UTC and ends at 02:00 UTC will trigger the system to calculate positions and produce matrices for 00:00, 00:10, 00:20, and on and on, up to 02:00.
- 
+
+![](https://blogger.googleusercontent.com/img/a/AVvXsEjQ7u_yIhOoZN62koF4nwqfUqXNnziosDeOSbLX-XJ9ZDhhz-5_2RnoDqSBPGPheIL1c0aFMdYxm0dY9bBjl0k9FT-GM1hy5XvmmJdzPFqQHZut-_Sgk9NNrFUrCPOy8AyRa83ynP__GZw4RRF8PDOXqInrHKrBRmt-ipmcsN2t7dlNCXlHiDurLKl8jcg)
 ## Customization and Extension
 
 •	Configuration Adjustments:
