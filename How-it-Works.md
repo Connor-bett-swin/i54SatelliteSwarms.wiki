@@ -95,10 +95,10 @@ The <system name> Argument Parser is a hierarchy of commands and options for the
 
 ## Federated Learning Block
 
-> What does it do?
+### What does it do?
 The Federated Learning Block is responsible for starting a number of clients to act as the swarm of edge compute devices for the distributed learning system. The client count as well as the round count are the main interactable pieces of functionality for this system and will represent the desired configuration for the satellite array that is being simulated _(NOTE: the client count will be derived from the number of Satellites provided in the ingested TLE file if the System is being ran in the FLOMPS integrated mode)_. The current Implementation of the Federated Learning relies on the Library Flower FL, This Framework creates a server and the desired number of clients and facilitates the communication of the devices through a local gRPC server. The machine learning model that is utilised by the clients is set when instantiating the FL model. 
 
-> Configuration Guide
+### Configuration Guide
 **FL:**
 * num_clients: manual configuration of how many clients you want created for the FL execution, this will be overridden in the context of a FLOMPS execution as the client count will be decided by the number of satellites present in the ingested TLE file.
 * num_rounds: Manual configuration of the number of rounds for the FL execution to process before returning the results
