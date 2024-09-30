@@ -10,12 +10,12 @@ The FLOMPS simulation workflow accepts a TLE file and simulates satellite adjace
 python main.py flomps [TLE file] [options…]
 
 ### Available Options
-* start-time [YY:MM:DD HH:MM:SS]
-* end-time [YY:MM:DD HH:MM:SS]
-* timestep [int minutes]
-* num-rounds [int]
-* model-type [”ResNet50”, “SimpleCNN”]
-* data-set [”MNIST”]
+* --start-time [YY:MM:DD HH:MM:SS]
+* --end-time [YY:MM:DD HH:MM:SS]
+* --timestep [int minutes]
+* --num-rounds [int]
+* --model-type [”ResNet50”, “SimpleCNN”]
+* --data-set [”MNIST”]
 
 ### Notes
 - Further commands available in JSON for manual configuration of Satellite Simulator, Algorithm and Federated Learning modules.
