@@ -7,7 +7,7 @@
 The FLOMPS simulation workflow accepts a TLE file and simulates satellite adjacency, parameter server delegation and runs a mock Federated Learning cycle. _Note: FL does not run in a decentralised server mode to support the FLOMPS algorithm at this stage._ 
 
 ### CLI Format
-python main.py flomps <TLE file> [options…]
+python main.py flomps [TLE file] [options…]
 
 ### Available Options
 * start-time [YY:MM:DD HH:MM:SS]
