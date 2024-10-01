@@ -11,17 +11,17 @@ python main.py flomps [TLE file] [options…]
 
 ### Available Options
 * --start-time [YY:MM:DD HH:MM:SS]:
-* Specifies the simulation start time.
+Specifies the simulation start time.
 * -- end-time [YY:MM:DD HH:MM:SS]:
-* Sets the simulation end time.
+Sets the simulation end time.
 * --timestep [int minutes]:
-* Time interval for satellite updates in minutes.
+Time interval for satellite updates in minutes.
 * --num-rounds [int]:
-* Number of federated learning training rounds.
+Number of federated learning training rounds.
 * --model-type ["ResNet50", "SimpleCNN"]:
-* The machine learning model to use for federated learning.
+The machine learning model to use for federated learning.
 * --data-set ["MNIST"]:
-* The dataset for training the model.
+The dataset for training the model.
 
 ### Notes
 - Further commands available in JSON for manual configuration of Satellite Simulator, Algorithm and Federated Learning modules.
