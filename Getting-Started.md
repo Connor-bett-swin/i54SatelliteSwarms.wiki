@@ -30,10 +30,10 @@ The dataset for training the model.
 ### Configuration Using options.json
 In addition to the CLI options, FLOMPS relies on an options.json file to define more detailed settings. This file allows the user to pre-configure the satellite simulation, algorithm behaviour, and federated learning settings.
 
-## Structure of options.json
+#### Structure of options.json
 The JSON file is structured into three main sections:
 
-# Satellite Simulation (sat_sim)
+##### Satellite Simulation (sat_sim)
 
 Configures parameters like the simulation's start and end times, time step for updates, and the number and type of satellites.
 Example:
