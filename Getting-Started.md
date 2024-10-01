@@ -38,19 +38,19 @@ The JSON file is structured into three main sections:
 Configures parameters like the simulation's start and end times, time step for updates, and the number and type of satellites.
 Example:
 
-"sat_sim": {
-    "start_time": "2024-09-24 12:00:00",
-    "end_time": "2024-09-24 14:00:00",
-    "timestep": 600,  // in seconds
-    "satellite_count": 4,
-    "constellation_type": "delta",
-    "ground_station": {
-        "location": {
-            "lat": 35.6895,
-            "long": 139.6917
+    "sat_sim": {
+        "start_time": "2024-09-24 12:00:00",
+        "end_time": "2024-09-24 14:00:00",
+        "timestep": 600,  // in seconds
+        "satellite_count": 4,
+        "constellation_type": "delta",
+        "ground_station": {
+            "location": {
+                "lat": 35.6895,
+                "long": 139.6917
+            }
         }
     }
-}
 
 ### Example
 ```shell python main.py flomps satellites.tle --start-time="2024-09-25 12:00:00" --end-time="2024-09-26 12:00:00" --timestep=60```
