@@ -71,9 +71,7 @@ Example:
     "sat_sim": {
         "start_time": "2024-09-24 12:00:00",
         "end_time": "2024-09-24 14:00:00",
-        "timestep": 600,  // in seconds
-        "satellite_count": 4,
-        "constellation_type": "delta",
+        "timestep": 600,
         "ground_station": {
             "location": {
                 "lat": 35.6895,
