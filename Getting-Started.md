@@ -36,6 +36,8 @@ Specifies the simulation start time.
 * -- end-time [YY:MM:DD HH:MM:SS]:
 Sets the simulation end time.
 * --timestep [int minutes]:
+* --num-clients [int]:
+Number of federated learning clients _(not required for end-to-end simulation pipeline)_.
 Time interval for satellite updates in minutes.
 * --num-rounds [int]:
 Number of federated learning training rounds.
@@ -47,7 +49,7 @@ The dataset for training the model.
 **Workflow Options**
 --sat-sim-only: Run the Satellite Simulator on its own, requires a TLE file (currently accepts .txt file format).
 --algorithm: Run the FLOMPS Algorithm on its own, requires an Adjacency Matrix file.
---fl-only: Run Federated Learning (FL) on its own. (Beta-Mode) Ensure --num-clients is specified along with a dummy input file to purely test FL. 
+--fl-only: Run Federated Learning (FL) on its own. (Beta-Mode) Use --num-clients to specify client count along with a dummy input file to purely test FL. 
 
 **NOTE: Argument options must use dashes e.g. --start-time. Argparse automatically stores the dash input format as the JSON format (--start-time -> start_time).**
 
@@ -85,7 +87,7 @@ Example:
 **End-to-End Simulation**
 24-hour cycle
 ```shell
-python main.py flomps TLEs/SatCount4.tle --start-time "2024-09-25 12:00:00" --end-time "2024-09-26 12:00:00" --timestep 60
+python main.py flomps TLEs/SatCount4.tle --start-time "2024-09-25 12:00:00" --end-time "2024-09-26 12:00:00" --timestep 60 --num-rounds 4
 ```
 
 **Run Standalone Module**
