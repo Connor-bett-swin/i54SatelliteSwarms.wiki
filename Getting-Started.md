@@ -35,10 +35,9 @@ python main.py flomps [TLE file] [options…]
 Specifies the simulation start time.
 * -- end-time [YY:MM:DD HH:MM:SS]:
 Sets the simulation end time.
-* --timestep [int minutes]:
+* --timestep [int minutes]: Time interval for satellite updates in minutes.
 * --num-clients [int]:
 Number of federated learning clients _(not required for end-to-end simulation pipeline)_.
-Time interval for satellite updates in minutes.
 * --num-rounds [int]:
 Number of federated learning training rounds.
 * --model-type ["ResNet50", "SimpleCNN"]:
