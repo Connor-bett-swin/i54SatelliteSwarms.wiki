@@ -1,7 +1,6 @@
 ## Contents
-1.
-2.
-3.
+1. Environment Setup
+2. FLOMPS
 
 ## Environment Setup
 ### Python venv
@@ -23,7 +22,7 @@ Note: Due to a currently unresolved pip error, the following packages are requir
 
 
 ## FLOMPS
-The FLOMPS simulation workflow accepts a TLE file and simulates satellite adjacency, parameter server delegation and runs a mock Federated Learning cycle. 
+The FLOMPS simulation workflow accepts a TLE file and simulates satellite adjacency, parameter server delegation and runs a mock Federated Learning cycle. Modules can be run independently as standalone functionality, or together in sequence for an end-to-end simulation pipeline.
 
 _Note: FL does not run in a decentralised server mode to support the FLOMPS algorithm at this stage and Satellite Simulator GUI mode is currently unsupported._
 
@@ -31,6 +30,7 @@ _Note: FL does not run in a decentralised server mode to support the FLOMPS algo
 python main.py flomps [TLE file] [options…]
 
 ### Available Options
+**Module Options**
 * --start-time [YY:MM:DD HH:MM:SS]:
 Specifies the simulation start time.
 * -- end-time [YY:MM:DD HH:MM:SS]:
@@ -43,6 +43,11 @@ Number of federated learning training rounds.
 The machine learning model to use for federated learning (SimpleCNN recommended for testing).
 * --data-set ["MNIST"]:
 The dataset for training the model.
+
+**Workflow Options**
+--sat-sim-only: Run the Satellite Simulator on its own, requires a TLE file (currently accepts .txt file format).
+--algorithm: Run the FLOMPS Algorithm on its own, requires an Adjacency Matrix file.
+--fl-only: Run Federated Learning (FL) on its own. (Beta-Mode) Ensure --num-clients is specified along with a dummy input file to purely test FL. 
 
 **NOTE: Argument options must use dashes e.g. --start-time. Argparse automatically stores the dash input format as the JSON format (--start-time -> start_time).**
 
@@ -75,7 +80,16 @@ Example:
         }
     }
 
-### Example
+### Examples
+
+**End-to-End Simulation**
+24-hour cycle
 ```shell
 python main.py flomps TLEs/SatCount4.tle --start-time "2024-09-25 12:00:00" --end-time "2024-09-26 12:00:00" --timestep 60
+```
+
+**Run Standalone Module**
+Where "output.txt" is a previously generated Adjacency Matrix produced by the Satellite Simulator
+```shell
+python main.py flomps output.txt --algorithm-only
 ```
