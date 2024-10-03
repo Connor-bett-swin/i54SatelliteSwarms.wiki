@@ -3,8 +3,29 @@
 2.
 3.
 
+## Environment Setup
+### Python venv
+
+Run the following in your desired folder:
+```shell
+python -m venv .venv
+```
+```shell
+pip install -r requirements.txt
+```
+
+Note: Due to a currently unresolved pip error, the following packages are required to be installed manually:
+* Tensorflow
+* Skyfield
+* numpy
+* flwr
+* pandas
+
+
 ## FLOMPS
-The FLOMPS simulation workflow accepts a TLE file and simulates satellite adjacency, parameter server delegation and runs a mock Federated Learning cycle. _Note: FL does not run in a decentralised server mode to support the FLOMPS algorithm at this stage._ 
+The FLOMPS simulation workflow accepts a TLE file and simulates satellite adjacency, parameter server delegation and runs a mock Federated Learning cycle. 
+
+_Note: FL does not run in a decentralised server mode to support the FLOMPS algorithm at this stage and Satellite Simulator GUI mode is currently unsupported._
 
 ### CLI Format
 python main.py flomps [TLE file] [options…]
@@ -19,9 +40,11 @@ Time interval for satellite updates in minutes.
 * --num-rounds [int]:
 Number of federated learning training rounds.
 * --model-type ["ResNet50", "SimpleCNN"]:
-The machine learning model to use for federated learning.
+The machine learning model to use for federated learning (SimpleCNN recommended for testing).
 * --data-set ["MNIST"]:
 The dataset for training the model.
+
+**NOTE: Argument options must use dashes e.g. --start-time. Argparse automatically stores the dash input format as the JSON format (--start-time -> start_time).**
 
 ### Notes
 - Further commands available in JSON for manual configuration of Satellite Simulator, Algorithm and Federated Learning modules.
@@ -53,4 +76,6 @@ Example:
     }
 
 ### Example
-```shell python main.py flomps satellites.tle --start-time="2024-09-25 12:00:00" --end-time="2024-09-26 12:00:00" --timestep=60```
+```shell
+python main.py flomps TLEs/SatCount4.tle --start-time "2024-09-25 12:00:00" --end-time "2024-09-26 12:00:00" --timestep 60
+```
