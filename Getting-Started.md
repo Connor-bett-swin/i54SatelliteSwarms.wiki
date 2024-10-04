@@ -81,16 +81,37 @@ Example:
 
 ##### Algorithm Configuration (algorithm)
 
-Specifies the satellites involved and settings related to the algorithm execution.
+Choosing to return algorithm output in a file.
 Example:
 
     "algorithm": {
-        "satellite_names": [
-            "Sat1",
-            "Sat2",
-            "Sat3",
-            "Sat4"
-        ]
+        "module_settings": {
+            "output_to_file": true
+        }
+    }
+
+##### Federated Learning (federated_learning)
+
+Defines federated learning parameters such as the number of training rounds, clients, model type, dataset, timing (tick) configuration & round configuration.
+Example:
+
+    "federated_learning": {
+        "num_rounds": 1,
+        "num_clients": 4,
+        "model_type": "ResNet50",
+        "data_set": "MNIST",
+        "tick": {
+            "tick_configuration": {
+                "tick_behavior": "Adaptive",
+                "tick_overflow": 0.2,
+                "tick_underflow": 0.1
+            },
+            "round_configuration": {
+                "expected_round_time": 15,
+                "expected_training_time": 10,
+                "expected_aggregation_time": 5
+            }
+        }
     }
 
 ### Examples
