@@ -79,6 +79,20 @@ Example:
         }
     }
 
+##### Algorithm Configuration (algorithm)
+
+Specifies the satellites involved and settings related to the algorithm execution.
+Example:
+
+    "algorithm": {
+        "satellite_names": [
+            "Sat1",
+            "Sat2",
+            "Sat3",
+            "Sat4"
+        ]
+    }
+
 ### Examples
 
 **End-to-End Simulation**
