@@ -86,6 +86,7 @@ The <system name> Argument Parser is a hierarchy of commands and options for the
 ## Algorithm Block
 
 > What does it do?
+The Algorithm Component is responsible for implementing a selection criteria to choose an aggregator satellite for a given timestamp. The Adjacency Matrices representing the connections between satellites undergoes trimming as they flow into the component core. The satellite with high number of connections are selected as aggregator and the connections that do not directly involve the aggregator satellite are removed. Hence the trimming retains only the connections that indicate primary communication pathway for that timestamp. This component ensures that not any single satellite is being overwhelmed by selecting satellites with highest connectivity and prioritizing those with fewer prior selections. The FLAM output records data across multiple attributes like timestamps, satellite counts, selected satellite, aggregator flags and trimmed Federated Learning Adjacency Matrices. 
 
 ***
 
