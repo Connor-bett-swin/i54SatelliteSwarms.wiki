@@ -34,10 +34,12 @@ Project i54 is intended to do the following:
 
 2. **Satellite Simulator:** Its job is to convert inputs from Two-Line Element (TLE) sets into dynamic simulations of satellite orbits. The information produced by the simulations, such as orbital trajectories and adjacency matrices that show the likelihood of satellite communication at specific times are utilised as the base model for timings for connection between nodes in the FL Model.
 
-3. **Federated Learning Module (FL Algorithm Processing):** The federated learning model distributes the data samples between the swarm of satellites. It will facilitate the decentralised training data and aggregate it to ensure that each satellite in the swarm has a relevant section of the whole model.
+3. **Algorithm Module (FL Algorithm Processing):** The Algorithm module implements the selection criteria to choose the satellite with highest number of connections. This module trims the connections that do not directly involve the selected aggregator satellite. It also prevent any single satellite from being overwhelmed when multiple satellites are with same number of connections between them by prioritizing with fewer prior selections.
 
-4. **User Interfaces (Configuration GUI):** It is intended to function as a logical interface layer on top of the JSON configuration structure, giving users a user-friendly interface via which they may define simulation variables without having to write any code. 
+4. **Federated Learning Module (FL Algorithm Processing):** The federated learning model distributes the data samples between the swarm of satellites. It will facilitate the decentralised training data and aggregate it to ensure that each satellite in the swarm has a relevant section of the whole model.
 
-5. **Output Analysis (MATLAB):** As a final stage of this project, MATLAB will be used to create a system analysis to determine the effectiveness of the developed project. However, this stage will be utilised as a supplementary measure, as the project will be overseen by the Client who will be able to assist in concurrent evaluation of the system.
+5. **User Interfaces (Configuration GUI):** It is intended to function as a logical interface layer on top of the JSON configuration structure, giving users a user-friendly interface via which they may define simulation variables without having to write any code. 
+
+6. **Output Analysis (MATLAB):** As a final stage of this project, MATLAB will be used to create a system analysis to determine the effectiveness of the developed project. However, this stage will be utilised as a supplementary measure, as the project will be overseen by the Client who will be able to assist in concurrent evaluation of the system.
 
 Please see [How it Works](How-it-Works) for an in-depth explanation of the i54 System!
