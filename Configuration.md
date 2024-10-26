@@ -42,10 +42,9 @@
 
 #### algorithm
 > explain what it is
-#### no_of_nodes
-> explain what it is & how it can be configured
-#### node_names
-> explain what it is & how it can be configured
+#### output_file
+> When this is set to true, a text file containing FLAM output is created in algorithm component's output folder.
+
 
 #### federated_learning
 > explain what it is
