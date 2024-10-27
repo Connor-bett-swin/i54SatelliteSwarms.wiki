@@ -11,7 +11,7 @@
       f. [lat](#lat)\
       g. [long](#long)
    2. [algorithm](#algorithm)\
-      a. [output_file](#output_file)\
+      a. [output_file](#output_file)
    3. [federated_learning](#federated_learning)\
       a. [num_rounds](#num_rounds)\
       b. [num_clients](#num_clients)\
