@@ -54,18 +54,10 @@ The <system name> Argument Parser is a hierarchy of commands and options for the
     * To promote modularity, module subparsers are defined irrespective of workflow commands, such that they can be plugged into any. For example, the Satellite Simulator functionality may be applicable to both FLOMPS and another workflow. In this case, a singular defined Satellite Simulator subparser can be provided to both FLOMPS and other commands. 
 3. **Arguments** - Finally, within subparsers, arguments are specified which correspond with the JSON configuration file properties designed to be user-facing.
 
-## Control Block and Satellite Simulator Block
-
-> What does it do?
-
-***
-<div align="center">
-<img src="https://github.com/Connor-bett-swin/i54SatelliteSwarms/blob/Wiki-Images/Sat%20FL%20Sim%20UML%20class%20-%20Copy%20(3).jpeg" alt="Alt text" width="700"/>
-</div>
-
 ## Algorithm Block
 
 > What does it do?
+
 The Algorithm Component is responsible for implementing a selection criteria to choose an aggregator satellite for a given timestamp. The Adjacency Matrices representing the connections between satellites undergoes trimming as they flow into the component core. The satellite with high number of connections are selected as aggregator and the connections that do not directly involve the aggregator satellite are removed. Hence the trimming retains only the connections that indicate primary communication pathway for that timestamp. This component ensures that not any single satellite is being overwhelmed by selecting satellites with highest connectivity and prioritizing those with fewer prior selections. The FLAM output records data across multiple attributes like timestamps, satellite counts, selected satellite, aggregator flags and trimmed Federated Learning Adjacency Matrices. 
 
 ***
