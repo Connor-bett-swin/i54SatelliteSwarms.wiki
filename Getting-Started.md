@@ -1,7 +1,7 @@
 ## Contents
 1. [Environment Setup](#Environment-Setup)
 2. [FLOMPS](#FLOMPS)
-i. [Configuration Using options.json](#Configuration-Using-options.json)
+3. [Configuration Using options.json](#Configuration-Using-options.json)
 
 ## Environment Setup
 ### Python venv
