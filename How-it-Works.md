@@ -5,14 +5,6 @@
    iii. [Federated Learning Block](#Federated-Learning-Block)
 3.
 
-# Deep-Dive into the System Design
-> [explanation of architecture - how the system works and how its broken down (pls mention its meant to be modular for standalone use)]\
-> [add system architecture diagram in here]
-
-<div align="center">
-<img src="https://github.com/Connor-bett-swin/i54SatelliteSwarms/blob/Wiki-Images/Sat%20FL%20Sim%20UML%20class%20-%20Copy%20(4).jpeg" alt="Alt text" width="700"/>
-</div>
-
 ## Module Factory
 The Module Factory is responsible for creating modules according to the structure defined for configuration, input handling and output formatting. A module is designed to have compartments that encapsulate communication functionality and act as a facade, concealing internal simulation logic, making them simple to construct and utilise (see Module). Config, Handler and Output module compartments are pieced together and packaged for easy access. The Module Factory also defines module identifiers to support standalone execution and seamless mapping between command line input and configuration. 
 
