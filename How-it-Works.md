@@ -55,6 +55,7 @@ The <system name> Argument Parser is a hierarchy of commands and options for the
 3. **Arguments** - Finally, within subparsers, arguments are specified which correspond with the JSON configuration file properties designed to be user-facing.
 
 ## Algorithm Block
+### What does it do?
 
 The Algorithm Component is responsible for implementing a selection criteria to choose an aggregator satellite for a given timestamp. The Adjacency Matrices representing the connections between satellites undergoes trimming as they flow into the component core. The satellite with high number of connections are selected as aggregator and the connections that do not directly involve the aggregator satellite are removed. 
 
@@ -69,7 +70,9 @@ Hence the trimming retains only the connections that indicate primary communicat
 ## Federated Learning Block
 
 ### What does it do?
-The Federated Learning Block is responsible for starting a number of clients to act as the swarm of edge compute devices for the distributed learning system. The client count as well as the round count are the main interactable pieces of functionality for this system and will represent the desired configuration for the satellite array that is being simulated _(NOTE: the client count will be derived from the number of Satellites provided in the ingested TLE file if the System is being ran in the FLOMPS integrated mode)_. The current Implementation of the Federated Learning relies on the Library Flower FL, This Framework creates a server and the desired number of clients and facilitates the communication of the devices through a local gRPC server. The machine learning model that is utilised by the clients is set when instantiating the FL module. 
+The Federated Learning Block is responsible for starting a number of clients to act as the swarm of edge compute devices for the distributed learning system. The client count as well as the round count are the main interactable pieces of functionality for this system and will represent the desired configuration for the satellite array that is being simulated _(NOTE: the client count will be derived from the number of Satellites provided in the ingested TLE file if the System is being ran in the FLOMPS integrated mode)_.
+
+The current Implementation of the Federated Learning relies on the Library Flower FL, This Framework creates a server and the desired number of clients and facilitates the communication of the devices through a local gRPC server. The machine learning model that is utilised by the clients is set when instantiating the FL module. 
 
 ### Configuration Guide
 **FL:**
