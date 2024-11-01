@@ -1,9 +1,9 @@
 # Contents
-1. [Deep-Dive into the System Design](#Deep-Dive-into-the-System-Design)\
-   i. [Control Block and Satellite Simulator Block](#Control-Block-and-Satellite-Simulator-Block) \
-   ii. [Algorithm Block](#Algorithm-Block)\
-   iii. [Federated Learning Block](#Federated-Learning-Block)
-3.
+1. [Module Factory](#Module-Factory)
+2. [Module Creation](#Module-Creation)
+3. [Argument Parser](#Argument-Parser)
+4. [Algorithm Block](#Algorithm-Block)
+5. [Federated Learning Block](#Federated-Learning-Block)
 
 ## Module Factory
 The Module Factory is responsible for creating modules according to the structure defined for configuration, input handling and output formatting. A module is designed to have compartments that encapsulate communication functionality and act as a facade, concealing internal simulation logic, making them simple to construct and utilise (see Module). Config, Handler and Output module compartments are pieced together and packaged for easy access. The Module Factory also defines module identifiers to support standalone execution and seamless mapping between command line input and configuration. 
