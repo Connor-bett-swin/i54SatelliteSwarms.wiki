@@ -4,10 +4,10 @@
 
 # Project i54 - S.P.A.C.E
 _Validating a New Concept in Federated Learning for Satellite Swarms_
-1. [What is S.P.A.C.E?](#What-is-S.P.A.C.E?)
-2. [What does S.P.A.C.E do?](#What-does-S.P.A.C.E-do?)
+1. [What is SPACE?](#What-is-SPACE?)
+2. [What does SPACE do?](#What-does-SPACE-do?)
 
-## What is S.P.A.C.E?
+## What is SPACE?
 
 The Satellite Parametric Analysis Computing Environment (S.P.A.C.E) is a Python-based system which will be used as a validation tool for a current novel concept that aims to advance Federated Learning (FL) in the context of satellite swarms.
 
