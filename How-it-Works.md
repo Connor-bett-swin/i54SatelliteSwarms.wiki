@@ -1,4 +1,4 @@
-# Contents
+## Contents
 1. [Module Factory](#Module-Factory)
 2. [Argument Parser](#Argument-Parser)
 3. [Algorithm Block](#Algorithm-Block)
