@@ -4,10 +4,10 @@
 
 # Project i54 - S.P.A.C.E
 _Validating a New Concept in Federated Learning for Satellite Swarms_
-1. [What is SPACE?](#What-is-SPACE?)
-2. [What does SPACE do?](#What-does-SPACE-do?)
+1. [What is Project i54?](#What-is-Project-i54?)
+2. [What does Project i54 do?](#What-does-Project i54-do?)
 
-## What is SPACE?
+## What is Project i54?
 
 The Satellite Parametric Analysis Computing Environment (S.P.A.C.E) is a Python-based system which will be used as a validation tool for a current novel concept that aims to advance Federated Learning (FL) in the context of satellite swarms.
 
@@ -15,11 +15,11 @@ The Satellite Parametric Analysis Computing Environment (S.P.A.C.E) is a Python-
 
 The initial concept that S.P.A.C.E originates, stems from the growing demand of Earth Observational (EO) data and its high threshold for time and power consumption during the transmission of cosmic-scale data. In this case, researchers are looking toward the application of Machine Learning in space wherein satellites have the ability to transmit trained models during the course of their orbits; a method tokened as distributed training which extends the concept of Federated Learning.
 
-Essentially, the algorithm that Project i54 is meant to validate leverages the predictability of satellite orbits by calculating future satellite positions which result in the formation of smart communication paths where an optimal satellite can be nominated as the parameter server rather than the ground station in current EO application. 
+Essentially, the algorithm that S.P.A.C.E is meant to validate leverages the predictability of satellite orbits by calculating future satellite positions which result in the formation of smart communication paths where an optimal satellite can be nominated as the parameter server rather than the ground station in current EO application. 
 
-Project i54 is designed to be a simulation suite that validates the developed algorithm advancing towards Technology Readiness Level 3 (TRL-3).
+S.P.A.C.E is designed to be a simulation suite that validates the developed algorithm advancing towards Technology Readiness Level 3 (TRL-3).
 
-## What does S.P.A.C.E do?
+## What does Project i54 do?
 
 The simulation system for satellite swarms is an intricate network of analytical tools, simulation processing units, and user interfaces. The purpose of this technology is to make it easier to study and analyse federated learning algorithms in the context of satellite swarms.
 
