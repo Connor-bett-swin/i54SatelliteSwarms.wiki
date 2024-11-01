@@ -61,8 +61,6 @@ The Algorithm Component is responsible for implementing a selection criteria to 
 
 Hence the trimming retains only the connections that indicate primary communication pathway for that timestamp. This component ensures that not any single satellite is being overwhelmed by selecting satellites with highest connectivity and prioritizing those with fewer prior selections. The FLAM output records data across multiple attributes like timestamps, satellite counts, selected satellite, aggregator flags and trimmed Federated Learning Adjacency Matrices. 
 
-***
-
 ## Federated Learning Block
 
 ### What does it do?
