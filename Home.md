@@ -2,28 +2,28 @@
 <img src="https://www.swinburne.edu.au/content/dam/media/brand/logo-long-full.svg" alt="Alt text" width="500"/>
 </div>
 
-# Project i54 
+# Project i54 - S.P.A.C.E
 _Validating a New Concept in Federated Learning for Satellite Swarms_
-1. [What is Project i54?](#What-is-Project-i54?)
-2. [What does Project i54 do?](#What-does-Project-i54-do?)
+1. [What is S.P.A.C.E?](#What-is-S.P.A.C.E?)
+2. [What does S.P.A.C.E do?](#What-does-S.P.A.C.E-do?)
 
-## What is Project i54?
+## What is S.P.A.C.E?
 
-Project i54 is a Python-based system which will be used as a validation tool for a current novel concept that aims to advance Federated Learning (FL) in the context of satellite swarms.
+The Satellite Parametric Analysis Computing Environment (S.P.A.C.E) is a Python-based system which will be used as a validation tool for a current novel concept that aims to advance Federated Learning (FL) in the context of satellite swarms.
 
 **Initial Concept**
 
-The initial concept that Project i54 originates, stems from the growing demand of Earth Observational (EO) data and its high threshold for time and power consumption during the transmission of cosmic-scale data. In this case, researchers are looking toward the application of Machine Learning in space wherein satellites have the ability to transmit trained models during the course of their orbits; a method tokened as distributed training which extends the concept of Federated Learning.
+The initial concept that S.P.A.C.E originates, stems from the growing demand of Earth Observational (EO) data and its high threshold for time and power consumption during the transmission of cosmic-scale data. In this case, researchers are looking toward the application of Machine Learning in space wherein satellites have the ability to transmit trained models during the course of their orbits; a method tokened as distributed training which extends the concept of Federated Learning.
 
 Essentially, the algorithm that Project i54 is meant to validate leverages the predictability of satellite orbits by calculating future satellite positions which result in the formation of smart communication paths where an optimal satellite can be nominated as the parameter server rather than the ground station in current EO application. 
 
 Project i54 is designed to be a simulation suite that validates the developed algorithm advancing towards Technology Readiness Level 3 (TRL-3).
 
-## What does Project i54 do?
+## What does S.P.A.C.E do?
 
 The simulation system for satellite swarms is an intricate network of analytical tools, simulation processing units, and user interfaces. The purpose of this technology is to make it easier to study and analyse federated learning algorithms in the context of satellite swarms.
 
-Project i54 is intended to do the following:
+S.P.A.C.E is intended to do the following:
 
 1. **Research Environment:** Researchers will be the primary users who interact with the simulation suite. To facilitate the users a GUI will be available or manually edit a JSON configuration file to input different configurations into the Simulation System, like satellite parameters and learning methods.
 
@@ -37,4 +37,4 @@ Project i54 is intended to do the following:
 
 6. **Output Analysis (MATLAB):** As a final stage of this project, MATLAB will be used to create a system analysis to determine the effectiveness of the developed project. However, this stage will be utilised as a supplementary measure, as the project will be overseen by the Client who will be able to assist in concurrent evaluation of the system.
 
-Please see [How it Works](How-it-Works) for an in-depth explanation of the i54 System!
+Please see [How it Works](How-it-Works) for an in-depth explanation of the S.P.A.C.E System!
