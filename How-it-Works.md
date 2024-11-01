@@ -1,20 +1,9 @@
 # Contents
-1. [System Architecture](#System-Architecture)
-2. [Deep-Dive into the System Design](#Deep-Dive-into-the-System-Design)\
+1. [Deep-Dive into the System Design](#Deep-Dive-into-the-System-Design)\
    i. [Control Block and Satellite Simulator Block](#Control-Block-and-Satellite-Simulator-Block) \
    ii. [Algorithm Block](#Algorithm-Block)\
    iii. [Federated Learning Block](#Federated-Learning-Block)
 3.
-
-# System Architecture
-> [brief overview of the system architecture]
-
-<div align="center">
-<img src="https://github.com/Connor-bett-swin/i54SatelliteSwarms/blob/Wiki-Images/System%20architecture.PNG" alt="Alt text" width="1000"/>
-</div>
-
-> [explain that this is focused on component based architecture]
-
 
 # Deep-Dive into the System Design
 > [explanation of architecture - how the system works and how its broken down (pls mention its meant to be modular for standalone use)]\
