@@ -4,7 +4,7 @@
 
 # Project i54 - S.P.A.C.E
 _Validating a New Concept in Federated Learning for Satellite Swarms_
-1. [What is SPACE?](#What-is-SPACE?)
+1. [What is SPACE?](What-is-SPACE?)
 2. [What does SPACE do?](#What-does-SPACE-do?)
 
 ## What is SPACE?
