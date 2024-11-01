@@ -1,4 +1,4 @@
-# Documentation for Satellite Simulator (SatSim)
+## Documentation for Satellite Simulator (SatSim)
 
 ## Overview
 
