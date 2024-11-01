@@ -5,7 +5,7 @@
 # Project i54 - S.P.A.C.E
 _Validating a New Concept in Federated Learning for Satellite Swarms_
 1. [What is Project i54?](#What-is-Project-i54?)
-2. [What does Project i54 do?](#What-does-Project-i54-do?)
+2. [What does Project i54 do?](##What-does-Project-i54-do?)
 
 ## What is Project i54?
 
